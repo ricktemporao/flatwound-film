@@ -4,7 +4,7 @@
   --paper: #fff;
   --bar: #1a1a1a;
   --red: #8f0f0f;
-  --display: "Krona One", "Lulo Clean", "Arial Black", sans-serif;   /* stands in for Wix's Lulo Clean */
+  --display: "Helvetica Neue", Helvetica, Arial, sans-serif;
   --gothic: "League Gothic", "Oswald", Impact, sans-serif;
   --body: "Helvetica Neue", Helvetica, Arial, sans-serif;
   --futura: "Jost", Futura, "Century Gothic", sans-serif;
@@ -60,10 +60,9 @@ main { overflow: hidden; }
 /* Headings */
 .display, .label, .about-title, .footer-brand {
   font-family: var(--display);
-  font-weight: 400;
+  font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: .14em;
-  -webkit-text-stroke: .04em currentColor; /* adds the heavier weight of Lulo Clean Bold */
+  letter-spacing: .06em;
 }
 .display {
   margin: 70px auto 20px;
